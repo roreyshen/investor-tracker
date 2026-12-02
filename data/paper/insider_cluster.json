@@ -402,6 +402,11 @@
    "date": "2026-12-01",
    "equity": 102025.54,
    "spy": 716.7
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 104854.06,
+   "spy": 732.92
   }
  ],
  "open": [
@@ -462,7 +467,13 @@
    "why": "PERLA STANLEY R (Director)"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "picked": "2026-12-02",
+   "ticker": "CWBC",
+   "why": "CAGLE DAWN M (EXECUTIVE VICE PRESIDENT)"
+  }
+ ],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
