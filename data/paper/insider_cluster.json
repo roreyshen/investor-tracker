@@ -1,5 +1,5 @@
 {
- "cash": 28952.56,
+ "cash": 18961.24,
  "closed": [
   {
    "closed": "2026-11-17",
@@ -465,15 +465,17 @@
    "shares": 1589,
    "ticker": "GNL",
    "why": "PERLA STANLEY R (Director)"
-  }
- ],
- "pending": [
+  },
   {
-   "picked": "2026-12-02",
+   "cost": 9991.32,
+   "entry": 23.96,
+   "opened": "2026-12-02",
+   "shares": 417,
    "ticker": "CWBC",
    "why": "CAGLE DAWN M (EXECUTIVE VICE PRESIDENT)"
   }
  ],
+ "pending": [],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
