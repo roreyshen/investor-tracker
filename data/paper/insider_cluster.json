@@ -1,5 +1,5 @@
 {
- "cash": 18961.24,
+ "cash": 8968.510000000002,
  "closed": [
   {
    "closed": "2026-11-17",
@@ -478,15 +478,17 @@
    "shares": 417,
    "ticker": "CWBC",
    "why": "CAGLE DAWN M (EXECUTIVE VICE PRESIDENT)"
-  }
- ],
- "pending": [
+  },
   {
-   "picked": "2026-12-03",
+   "cost": 9992.73,
+   "entry": 11.77,
+   "opened": "2026-12-03",
+   "shares": 849,
    "ticker": "GPRE",
    "why": "GRASSI CARL J. (Director)"
   }
  ],
+ "pending": [],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
