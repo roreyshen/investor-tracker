@@ -407,6 +407,11 @@
    "date": "2026-12-02",
    "equity": 104854.06,
    "spy": 732.92
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 105762.44,
+   "spy": 738.86
   }
  ],
  "open": [
@@ -475,7 +480,13 @@
    "why": "CAGLE DAWN M (EXECUTIVE VICE PRESIDENT)"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "picked": "2026-12-03",
+   "ticker": "GPRE",
+   "why": "GRASSI CARL J. (Director)"
+  }
+ ],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
