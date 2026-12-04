@@ -1,265 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001193125-26-468609:0",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY LCTX $26K - Mulroy (Director) - 11/17",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1509725/000119312526468609/0001193125-26-468609-index.htm"
-  },
-  {
-   "uid": "0000945621-26-001441:0",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY N/A $25K - Syvertsen (Pres) - 11/17",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2089676/000094562126001441/0000945621-26-001441-index.htm"
-  },
-  {
-   "uid": "0000945621-26-001443:0",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY N/A $20K - Nagpal (Portfolio) - 9/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2126229/000094562126001443/0000945621-26-001443-index.htm"
-  },
-  {
-   "uid": "0001493152-26-053246:0",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY NSPR $17K - Stuka (Director) - 11/17",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1528577/000149315226053246/0001493152-26-053246-index.htm"
-  },
-  {
-   "uid": "0000919574-26-008200:1",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY LCTX amount undisclosed - Broadwood Partners (Director) - 11/17",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1278388/000091957426008200/0000919574-26-008200-index.htm"
-  },
-  {
-   "uid": "0001193125-26-469031:0",
-   "queued_at": "2026-11-20T08:07:40.704686+00:00",
-   "text": "\ud83d\udfe2 BUY RMIX $113K - Heyer (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526469031/0001193125-26-469031-index.htm"
-  },
-  {
-   "uid": "0001193125-26-469031:1",
-   "queued_at": "2026-11-20T08:07:40.704686+00:00",
-   "text": "\ud83d\udfe2 BUY RMIX $70K - Heyer (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526469031/0001193125-26-469031-index.htm"
-  },
-  {
-   "uid": "0001213900-26-122444:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY PICS $299K - Teixeira Linares Marcio (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2121101/000121390026122444/0001213900-26-122444-index.htm"
-  },
-  {
-   "uid": "0001213900-26-122442:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY SAGT $268K - Ng (CEO) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2070001/000121390026122442/0001213900-26-122442-index.htm"
-  },
-  {
-   "uid": "0001213900-26-122460:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY PICS $233K - Pruett (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2111657/000121390026122460/0001213900-26-122460-index.htm"
-  },
-  {
-   "uid": "0001213900-26-122452:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY PICS $25K - Costa De Moura (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2121107/000121390026122452/0001213900-26-122452-index.htm"
-  },
-  {
-   "uid": "0001437749-26-037805:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY FLNA $23K - Barry (Pres) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1562371/000143774926037805/0001437749-26-037805-index.htm"
-  },
-  {
-   "uid": "0001437749-26-037807:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY FLNA $10K - Anderson (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2001911/000143774926037807/0001437749-26-037807-index.htm"
-  },
-  {
-   "uid": "0001274775-26-000005:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY TGEN $3K - Hatsopoulos (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1537435/000127477526000005/0001274775-26-000005-index.htm"
-  },
-  {
-   "uid": "0001274775-26-000005:2",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY TGEN $3K - Hatsopoulos (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1537435/000127477526000005/0001274775-26-000005-index.htm"
-  },
-  {
-   "uid": "0001917503-26-000004:0",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY TGEN $3K - Rangesh (CEO) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1917503/000191750326000004/0001917503-26-000004-index.htm"
-  },
-  {
-   "uid": "0001274775-26-000005:1",
-   "queued_at": "2026-11-20T16:59:08.116594+00:00",
-   "text": "\ud83d\udfe2 BUY TGEN $2K - Hatsopoulos (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1537435/000127477526000005/0001274775-26-000005-index.htm"
-  },
-  {
-   "uid": "0001493152-26-053506:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PRMB $614.9M - Orcp De Topco (10% Owner) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2046213/000149315226053506/0001493152-26-053506-index.htm"
-  },
-  {
-   "uid": "0001493152-26-053505:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PRMB $614.9M - Lee (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2042694/000149315226053505/0001493152-26-053505-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011411",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PLTR $85.9M - Alexander (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1823951/000195004726011411/0001950047-26-011411-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011405",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL KSPI $62.5M - Fintech Partners Ltd (Affiliate) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/2035126/000195004726011405/0001950047-26-011405-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075328:1",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL DIS $39.5M - Iger (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026075328/0001628280-26-075328-index.htm"
-  },
-  {
-   "uid": "0001104659-26-130671:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY KNOP $34.9M - Seglem (Director) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1681573/000110465926130671/0001104659-26-130671-index.htm"
-  },
-  {
-   "uid": "0001921094-26-001234",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL ACGLO $19.5M - Pasquesi (Director) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1227099/000192109426001234/0001921094-26-001234-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011389",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PLTR $13.8M - Alexander (Director) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1823951/000195004726011389/0001950047-26-011389-index.htm"
-  },
-  {
-   "uid": "0001401017-26-000004:2",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL INSM $13.1M - Schaeffer (Officer) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1401017/000140101726000004/0001401017-26-000004-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011412",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PLTR $12.4M - Shyam (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1824159/000195004726011412/0001950047-26-011412-index.htm"
-  },
-  {
-   "uid": "0001959173-26-008196",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL TYL $8.3M - Moore (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1250902/000195917326008196/0001959173-26-008196-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011415",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PLTR $8.2M - Ryan (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1823923/000195004726011415/0001950047-26-011415-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011414",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL PLTR $8.2M - David (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1823940/000195004726011414/0001950047-26-011414-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011385",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udd34 SELL HNGE $5.4M - James (Officer) - 11/20 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783108/000195004726011385/0001950047-26-011385-index.htm"
-  },
-  {
-   "uid": "0001380615-26-000016:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY GLXY $4.8M - Novogratz (CEO) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000016/0001380615-26-000016-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000039:1",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $889K - Cannon (CEO,) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000039/0001666120-26-000039-index.htm"
-  },
-  {
-   "uid": "0001193125-26-470253:2",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY ADTN $601K - Stanton (Chair) - 11/6",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1191219/000119312526470253/0001193125-26-470253-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000039:2",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $383K - Cannon (CEO,) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000039/0001666120-26-000039-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075233:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY SEI $269K - Brock (CEO) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1714868/000162828026075233/0001628280-26-075233-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075232:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY SEI $212K - Zartler (Chair) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026075232/0001628280-26-075232-index.htm"
-  },
-  {
    "uid": "0001628280-26-075234:0",
    "queued_at": "2026-11-20T23:03:59.537160+00:00",
    "text": "\ud83d\udfe2 BUY SEI $160K - Ramachandran (Pres) - 11/20",
@@ -3499,6 +3240,265 @@
    "text": "\ud83d\udd34 SELL ETON $6.7M - Radosavljevic (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
    "source": "form144",
    "url": "https://www.sec.gov/Archives/edgar/data/2149737/000197407826000435/0001974078-26-000435-index.htm"
+  },
+  {
+   "uid": "0001999371-26-027056:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL LFST $589.3M - Tpg Gp Llc - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903793/000199937126027056/0001999371-26-027056-index.htm"
+  },
+  {
+   "uid": "0001628280-26-077469:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL REF $123.8M - Refo (10% Owner) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148296/000162828026077469/0001628280-26-077469-index.htm"
+  },
+  {
+   "uid": "0001193125-26-488405:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL NP $114M - Bsiv Hold Lp (10% Owner) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087995/000119312526488405/0001193125-26-488405-index.htm"
+  },
+  {
+   "uid": "0001193125-26-488407:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL NP $76.9M - Ftv (10% Owner) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087488/000119312526488407/0001193125-26-488407-index.htm"
+  },
+  {
+   "uid": "0001493152-26-055418:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $46.2M - Goldentree Asset Managemen (10% Owner) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567892/000149315226055418/0001493152-26-055418-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:2",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $39.2M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:9",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $31.1M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008608",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL SNOW $29.4M - Garrett (Director) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008608/0001959173-26-008608-index.htm"
+  },
+  {
+   "uid": "0002022936-26-000021:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY LOMA $29M - Mindlin (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021/0002022936-26-000021-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:8",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $28.4M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:1",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $25.6M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:3",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $23.6M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:7",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $18.6M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001950047-26-011906",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL WDAY $18.3M - David Duffield Trust (10%) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327811/000195004726011906/0001950047-26-011906-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:6",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $14.6M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001973251-26-000046",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL SNOW $14.2M - Speiser (Affiliate) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000197325126000046/0001973251-26-000046-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:4",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $12.8M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0002061219-26-000029:1",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL CHYM $12.5M - King (Co-Founder) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061219/000206121926000029/0002061219-26-000029-index.htm"
+  },
+  {
+   "uid": "0001682852-26-000224:11",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL MRNA $12.1M - Hoge (Pres) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm"
+  },
+  {
+   "uid": "0001950047-26-011921",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL NBIX $10.4M - Kyle (Director) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567160/000195004726011921/0001950047-26-011921-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008596",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL SJM $8.3M - Smucker (Officer) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1251544/000195917326008596/0001959173-26-008596-index.htm"
+  },
+  {
+   "uid": "0001950047-26-011933",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL GENVR $8M - Ondrej (Director) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1911039/000195004726011933/0001950047-26-011933-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008612",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL TMO $7M - Casper (Officer) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1216055/000195917326008612/0001959173-26-008612-index.htm"
+  },
+  {
+   "uid": "0001949846-26-000702",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL STGW $5.7M - Penn (Officer) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771735/000194984626000702/0001949846-26-000702-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008586",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL SJM $5.2M - Knudsen (Officer) - 12/4 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463366/000195917326008586/0001959173-26-008586-index.htm"
+  },
+  {
+   "uid": "0001104659-26-134824:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY CTEV $4.1M - Ares Management Llc (10% Owner) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117555/000110465926134824/0001104659-26-134824-index.htm"
+  },
+  {
+   "uid": "0001104659-26-134821:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY CTEV $4.1M - Ares Management Llc (10% Owner) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1793548/000110465926134821/0001104659-26-134821-index.htm"
+  },
+  {
+   "uid": "0001104659-26-134888:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY SFUNY $2.8M - Mo (Director) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513214/000110465926134888/0001104659-26-134888-index.htm"
+  },
+  {
+   "uid": "0002022936-26-000021:1",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY LOMA $2.4M - Mindlin (Director) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021/0002022936-26-000021-index.htm"
+  },
+  {
+   "uid": "0001999001-26-000129:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY FUN $1.8M - Jaffer (Director) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm"
+  },
+  {
+   "uid": "0001628280-26-077486:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY XRN $1M - Fitzgerald (Director) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000048:1",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $883K - Cannon (CEO,) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000048/0001666120-26-000048-index.htm"
+  },
+  {
+   "uid": "0001568651-26-000112:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udd34 SELL OSCR $766K - Blackley (CFO) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000112/0001568651-26-000112-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000048:2",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $669K - Cannon (CEO,) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000048/0001666120-26-000048-index.htm"
+  },
+  {
+   "uid": "0001628280-26-077381:2",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY CWBC $47K - Bartlein (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
+  },
+  {
+   "uid": "0001628280-26-077381:1",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
+  },
+  {
+   "uid": "0001628280-26-077381:0",
+   "queued_at": "2026-12-04T23:28:56.887953+00:00",
+   "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
   }
  ]
 }
