@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001193125-26-468624:0",
-   "queued_at": "2026-11-20T00:49:57.629422+00:00",
-   "text": "\ud83d\udfe2 BUY DTI $50K - Rodriguez (Pres) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2050731/000119312526468624/0001193125-26-468624-index.htm"
-  },
-  {
    "uid": "0001193125-26-468609:0",
    "queued_at": "2026-11-20T00:49:57.629422+00:00",
    "text": "\ud83d\udfe2 BUY LCTX $26K - Mulroy (Director) - 11/17",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udfe2 BUY EONR $2K - Caravaggio (CEO) - 11/30",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/2007601/000121390026126572/0001213900-26-126572-index.htm"
+  },
+  {
+   "uid": "0001974078-26-000435",
+   "queued_at": "2026-12-04T16:17:14.203275+00:00",
+   "text": "\ud83d\udd34 SELL ETON $6.7M - Radosavljevic (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2149737/000197407826000435/0001974078-26-000435-index.htm"
   }
  ]
 }
