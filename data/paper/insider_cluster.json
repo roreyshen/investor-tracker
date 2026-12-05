@@ -1,5 +1,5 @@
 {
- "cash": 8968.510000000002,
+ "cash": 17.31000000000313,
  "closed": [
   {
    "closed": "2026-11-17",
@@ -496,15 +496,17 @@
    "shares": 849,
    "ticker": "GPRE",
    "why": "GRASSI CARL J. (Director)"
-  }
- ],
- "pending": [
+  },
   {
-   "picked": "2026-12-05",
+   "cost": 8951.2,
+   "entry": 33.4,
+   "opened": "2026-12-05",
+   "shares": 268,
    "ticker": "XRN",
    "why": "Whitlock Matthew Fitzsimmons (Chief Investment Officer)"
   }
  ],
+ "pending": [],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
