@@ -417,6 +417,11 @@
    "date": "2026-12-04",
    "equity": 108284.82,
    "spy": 739.18
+  },
+  {
+   "date": "2026-12-05",
+   "equity": 108284.82,
+   "spy": 739.18
   }
  ],
  "open": [
@@ -493,7 +498,13 @@
    "why": "GRASSI CARL J. (Director)"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "picked": "2026-12-05",
+   "ticker": "XRN",
+   "why": "Whitlock Matthew Fitzsimmons (Chief Investment Officer)"
+  }
+ ],
  "started": "2026-09-14",
  "strategy": "insider_cluster"
 }
