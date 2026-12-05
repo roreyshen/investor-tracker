@@ -1,55 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001628280-26-075234:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY SEI $160K - Ramachandran (Pres) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1705386/000162828026075234/0001628280-26-075234-index.htm"
-  },
-  {
-   "uid": "0001623963-26-000005:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY OFRM $142K - Morris (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1696556/000162396326000005/0001623963-26-000005-index.htm"
-  },
-  {
-   "uid": "0000905148-26-005096:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY OFRM $94K - Garner (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2083657/000090514826005096/0000905148-26-005096-index.htm"
-  },
-  {
-   "uid": "0001193125-26-470333:1",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY DTI $84K - Furst (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526470333/0001193125-26-470333-index.htm"
-  },
-  {
-   "uid": "0001193125-26-470333:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY DTI $81K - Furst (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526470333/0001193125-26-470333-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075249:1",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY OPAL $57K - Dols (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026075249/0001628280-26-075249-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075249:0",
-   "queued_at": "2026-11-20T23:03:59.537160+00:00",
-   "text": "\ud83d\udfe2 BUY OPAL $56K - Dols (Director) - 11/18",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026075249/0001628280-26-075249-index.htm"
-  },
-  {
    "uid": "0001213900-26-122587:0",
    "queued_at": "2026-11-20T23:03:59.537160+00:00",
    "text": "\ud83d\udfe2 BUY CRMD $52K - Lefkowitz (Director) - 11/18",
@@ -3499,6 +3450,55 @@
    "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
+  },
+  {
+   "uid": "0000950157-26-001315:0",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL RKT $600M - Gilbert (10% Owner) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000316:4",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL ANET $41.9M - Ullal (CEO and) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000316/0001596532-26-000316-index.htm"
+  },
+  {
+   "uid": "0001818599-26-000001:0",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL LI $16.6M - Wang (Director) - 12/1",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818599/000181859926000001/0001818599-26-000001-index.htm"
+  },
+  {
+   "uid": "0001818599-26-000001:1",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL LI $12.8M - Wang (Director) - 12/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818599/000181859926000001/0001818599-26-000001-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000511:0",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udfe2 BUY DXYZ $3.5M - Saba Capital Management (10% Owner) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm"
+  },
+  {
+   "uid": "20036879:1",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL JP Morgan Chase Financ $500K-1M - Biggs (Rep. SC03) - traded 10/23 (41d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
+  },
+  {
+   "uid": "20036879:2",
+   "queued_at": "2026-12-05T04:38:56.837676+00:00",
+   "text": "\ud83d\udd34 SELL KKR Real Estate Select $100K-250K - Biggs (Rep. SC03) - traded 10/21 (43d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
   }
  ]
 }
