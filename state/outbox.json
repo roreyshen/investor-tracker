@@ -1,90 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001633603-26-000007",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL YMM $15.5M - All Stars Investment (Affiliate) - 11/23 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1838413/000163360326000007/0001633603-26-000007-index.htm"
-  },
-  {
-   "uid": "0001213900-26-123184:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL FOCL $12.1M - Levy (10% Owner) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2088815/000121390026123184/0001213900-26-123184-index.htm"
-  },
-  {
-   "uid": "0001227099-26-000009:1",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL ACGL $11.4M - Pasquesi (Director) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1227099/000122709926000009/0001227099-26-000009-index.htm"
-  },
-  {
-   "uid": "0001959173-26-008235",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL GKOS $8.4M - Burns (Officer) - 11/23 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1644557/000195917326008235/0001959173-26-008235-index.htm"
-  },
-  {
-   "uid": "0001213900-26-123195:1",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY NONE $7.2M - Blackstone Holdings (10% Owner) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2049733/000121390026123195/0001213900-26-123195-index.htm"
-  },
-  {
-   "uid": "0001834600-26-000045",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL NEXN $7M - Mithaq Capital Spc (10%) - 11/23 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1849396/000183460026000045/0001834600-26-000045-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011443",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udd34 SELL DDOG $7M - Alexis (Director) - 11/23 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783984/000195004726011443/0001950047-26-011443-index.htm"
-  },
-  {
-   "uid": "0001213900-26-123195:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY NONE $3M - Blackstone Holdings (10% Owner) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2049733/000121390026123195/0001213900-26-123195-index.htm"
-  },
-  {
-   "uid": "0001284591-26-000004:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY HOS $1M - Hornbeck (Pres) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1284591/000128459126000004/0001284591-26-000004-index.htm"
-  },
-  {
-   "uid": "0001628280-26-075377:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY TMS $652K - Brown Michael Ashby (CEO) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2134354/000162828026075377/0001628280-26-075377-index.htm"
-  },
-  {
-   "uid": "0001104659-26-130796:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY GNL $200K - Weil (Pres) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926130796/0001104659-26-130796-index.htm"
-  },
-  {
-   "uid": "0001104659-26-130799:0",
-   "queued_at": "2026-11-23T21:26:44.001845+00:00",
-   "text": "\ud83d\udfe2 BUY GNL $150K - Richardson (Director) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2060334/000110465926130799/0001104659-26-130799-index.htm"
-  },
-  {
    "uid": "0001104659-26-130790:0",
    "queued_at": "2026-11-23T21:26:44.001845+00:00",
    "text": "\ud83d\udfe2 BUY GNL $96K - Galloway (See Remarks) - 11/19",
@@ -3499,6 +3415,90 @@
    "text": "\ud83d\udd34 SELL ORCL - Oracle Corporat $1K-15K - Tuberville (Senator) - 11/30",
    "source": "senate",
    "url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/"
+  },
+  {
+   "uid": "0001193125-26-490122",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL LB $121.6M - Landbridge Holdings Llc (10%) - 12/7 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029175/000119312526490122/0001193125-26-490122-index.htm"
+  },
+  {
+   "uid": "0001193125-26-490041:0",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL PTRN $110.9M - Kl Pattern Holdings (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087149/000119312526490041/0001193125-26-490041-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:26",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $62.7M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:24",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $45.7M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:28",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $32M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:25",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $20.4M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:27",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $19.3M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:2",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $13.2M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000323:8",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $13.2M - Ullal (CEO and) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000323/0001596532-26-000323-index.htm"
+  },
+  {
+   "uid": "0001596532-26-000321:6",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udd34 SELL ANET $11.1M - Bechtolsheim (10% Owner) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm"
+  },
+  {
+   "uid": "0001380615-26-000022:0",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udfe2 BUY GLXY $2M - Novogratz (CEO) - 12/7",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000022/0001380615-26-000022-index.htm"
+  },
+  {
+   "uid": "0001193125-26-490050:0",
+   "queued_at": "2026-12-08T10:35:49.693762+00:00",
+   "text": "\ud83d\udfe2 BUY ABTC $2M - Mateen (Director) - 12/3",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm"
   }
  ]
 }
