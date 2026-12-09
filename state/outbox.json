@@ -1,90 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001221820-26-000005:1",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY ANT $1.5M - Liddell (Director) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/0001221820-26-000005-index.htm"
-  },
-  {
-   "uid": "0001398344-26-020522:0",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY BPRE $1.2M - Kamfar (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426020522/0001398344-26-020522-index.htm"
-  },
-  {
-   "uid": "0000921895-26-003247:2",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY BH $1.1M - Biglari (Chair) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003247/0000921895-26-003247-index.htm"
-  },
-  {
-   "uid": "0000935836-26-000658:1",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY ANAB $1M - Ecor Capital Llc (Director) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1587114/000093583626000658/0000935836-26-000658-index.htm"
-  },
-  {
-   "uid": "0001193125-26-472825:0",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY RMIX $649K - Rees (Director) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2124337/000119312526472825/0001193125-26-472825-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000040:2",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $465K - Cannon (CEO,) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000040/0001666120-26-000040-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000040:1",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $370K - Cannon (CEO,) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000040/0001666120-26-000040-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000040:5",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $312K - Cannon (CEO,) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000040/0001666120-26-000040-index.htm"
-  },
-  {
-   "uid": "0000921895-26-003247:0",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY BH $312K - Biglari (Chair) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003247/0000921895-26-003247-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000040:4",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $311K - Cannon (CEO,) - 11/20",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000040/0001666120-26-000040-index.htm"
-  },
-  {
-   "uid": "0001853874-26-000016:0",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY SCOR $258K - Mclaughlin (CEO) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1853874/000185387426000016/0001853874-26-000016-index.htm"
-  },
-  {
-   "uid": "0001193125-26-472865:0",
-   "queued_at": "2026-11-24T05:27:43.712758+00:00",
-   "text": "\ud83d\udfe2 BUY RMIX $100K - Edgar (CEO) - 11/19",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2121178/000119312526472865/0001193125-26-472865-index.htm"
-  },
-  {
    "uid": "0001628280-26-075564:0",
    "queued_at": "2026-11-24T05:27:43.712758+00:00",
    "text": "\ud83d\udfe2 BUY TMS $85K - Moore (Director) - 11/19",
@@ -3499,6 +3415,90 @@
    "text": "\ud83d\udfe2 BUY NONE $500 - Booth - 12/7",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1845014/000143510926000176/0001435109-26-000176-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491324",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $230.4M - Thoma Bravo Fund (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491324/0001193125-26-491324-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491329",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $215.7M - Project Hotel California (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491329/0001193125-26-491329-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491317",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $130.9M - Thoma Bravo Fund (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491317/0001193125-26-491317-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491285:0",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL JCAP $110.9M - Jcf (10% Owner) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084202/000119312526491285/0001193125-26-491285-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491323",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $45.3M - Thoma Bravo Fund (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491323/0001193125-26-491323-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491320",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $39.8M - Thoma Bravo Fund (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491320/0001193125-26-491320-index.htm"
+  },
+  {
+   "uid": "0001246215-26-000004:1",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SNOW $29.4M - Garrett (Director) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000124621526000004/0001246215-26-000004-index.htm"
+  },
+  {
+   "uid": "0001539497-26-003273:0",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL MNRO $19.6M - Icahn (10% Owner) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1313666/000153949726003273/0001539497-26-003273-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491336",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $11.8M - Project (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526491336/0001193125-26-491336-index.htm"
+  },
+  {
+   "uid": "0001193125-26-491201:0",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $10.1M - Silver Point Capital (10% Owner) - 12/4",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567892/000119312526491201/0001193125-26-491201-index.htm"
+  },
+  {
+   "uid": "0000905148-26-005252",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $8.9M - Isq Global Fund (10%) - 12/8 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904934/000090514826005252/0000905148-26-005252-index.htm"
+  },
+  {
+   "uid": "0000902664-26-004782:1",
+   "queued_at": "2026-12-09T06:46:56.796893+00:00",
+   "text": "\ud83d\udfe2 BUY XBP $1.1M - Gates Capital Management (10% Owner) - 12/7",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839530/000090266426004782/0000902664-26-004782-index.htm"
   }
  ]
 }
