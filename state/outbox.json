@@ -1,272 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001493152-26-054235:0",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $384.6M - Carlyle Group Inc (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000149315226054235/0001493152-26-054235-index.htm"
-  },
-  {
-   "uid": "0001493152-26-054236:0",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $384.6M - Carlyle Mozart Coinvestmen (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2108756/000149315226054236/0001493152-26-054236-index.htm"
-  },
-  {
-   "uid": "0001493152-26-054234:0",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $384.6M - Cp Circle Ml (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2102784/000149315226054234/0001493152-26-054234-index.htm"
-  },
-  {
-   "uid": "0001493152-26-054231:0",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $384.6M - Tc Group Cayman (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000149315226054231/0001493152-26-054231-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478548:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $319.3M - Hellman Friedman Capital (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2074980/000119312526478548/0001193125-26-478548-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478552:1",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $230.5M - Bx Mozart Ml (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2108063/000119312526478552/0001193125-26-478552-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478553:1",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $230.5M - Bcp Holdings Mozart (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478552:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $57.1M - Bx Mozart Ml (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2108063/000119312526478552/0001193125-26-478552-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478553:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $57.1M - Bcp Holdings Mozart (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478552:3",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $34.8M - Bx Mozart Ml (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2108063/000119312526478552/0001193125-26-478552-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478553:3",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $34.8M - Bcp Holdings Mozart (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478548:3",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $33.8M - Hellman Friedman Capital (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2074980/000119312526478548/0001193125-26-478548-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478533:1",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL CPAY $21M - Clarke (Chair) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1506862/000119312526478533/0001193125-26-478533-index.htm"
-  },
-  {
-   "uid": "0001178937-26-000047",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL KYMR $20.7M - Atlas Venture Fund (Shareholder) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000117893726000047/0001178937-26-000047-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011519",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL AAPL $19.2M - Sabih And Andeleeb (Officer) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/2078476/000195004726011519/0001950047-26-011519-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478548:1",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MDLN $19.1M - Hellman Friedman Capital (10% Owner) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2074980/000119312526478548/0001193125-26-478548-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011554",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL KYMR $15.2M - Bruce (Director) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000195004726011554/0001950047-26-011554-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478533:3",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL CPAY $13.7M - Clarke (Chair) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1506862/000119312526478533/0001193125-26-478533-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478533:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL CPAY $12.2M - Clarke (Chair) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1506862/000119312526478533/0001193125-26-478533-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011553",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL BBIO $11.2M - Ronald (Director) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000195004726011553/0001950047-26-011553-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478533:6",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL CPAY $10.7M - Clarke (Chair) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1506862/000119312526478533/0001193125-26-478533-index.htm"
-  },
-  {
-   "uid": "0001193125-26-478517",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL TEVA $10M - Francis (Officer) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1673277/000119312526478517/0001193125-26-478517-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011526",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL ESTC $8.2M - Stichting (Affiliate) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1753445/000195004726011526/0001950047-26-011526-index.htm"
-  },
-  {
-   "uid": "0001959173-26-008323",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udd34 SELL MHO $6.2M - Schottenstein (Officer) - 11/25 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1204731/000195917326008323/0001959173-26-008323-index.htm"
-  },
-  {
-   "uid": "0001510281-26-000482:0",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY DXYZ $5.1M - Saba Capital Management (10% Owner) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000482/0001510281-26-000482-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:13",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $4.5M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:14",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $3.9M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:15",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $3.5M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:11",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $3.2M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:3",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $2.9M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $2.9M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:12",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $2.7M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:5",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $2.6M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:1",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $1.8M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:4",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $1.4M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:10",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $1.3M - Pagliuca (Director) - 11/24",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0000899140-26-001413:6",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY COHR $1.2M - Pagliuca (Director) - 11/23",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1240386/000089914026001413/0000899140-26-001413-index.htm"
-  },
-  {
-   "uid": "0001012975-26-001116:2",
-   "queued_at": "2026-11-26T02:30:18.185259+00:00",
-   "text": "\ud83d\udfe2 BUY PLBY $1M - Docler (Director) - 11/25",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001116/0001012975-26-001116-index.htm"
-  },
-  {
    "uid": "0001380615-26-000018:0",
    "queued_at": "2026-11-26T02:30:18.185259+00:00",
    "text": "\ud83d\udfe2 BUY GLXY $956K - Novogratz (CEO) - 11/25",
@@ -3499,6 +3233,272 @@
    "text": "\ud83d\udfe2 BUY Metropolitan Atlanta R $250K-500K - Scott (Senator) - traded 11/12 (27d ago)",
    "source": "senate",
    "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+  },
+  {
+   "uid": "0000950103-26-019126:1",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL ARXS $793.2M - Arcline Double Eagle (Director) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2129030/000095010326019126/0000950103-26-019126-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493681:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $636.4M - Thoma Bravo Co (10% Owner) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526493681/0001193125-26-493681-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493680:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SAIL $636.4M - Thoma Bravo Ugp (10% Owner) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000119312526493680/0001193125-26-493680-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493631",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL CHWY $429.7M - Buddy Chester Sub (10%) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1777952/000119312526493631/0001193125-26-493631-index.htm"
+  },
+  {
+   "uid": "0001292814-26-005498:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL BSBR $348.7M - Ohtsuki (Officer) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2122674/000129281426005498/0001292814-26-005498-index.htm"
+  },
+  {
+   "uid": "0000950103-26-019126:2",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL ARXS $193M - Arcline Double Eagle (Director) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2129030/000095010326019126/0000950103-26-019126-index.htm"
+  },
+  {
+   "uid": "0000908834-26-000601:6",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SN $25.6M - Barrocas (CEO) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm"
+  },
+  {
+   "uid": "0000908834-26-000601:12",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SN $22.7M - Barrocas (CEO) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm"
+  },
+  {
+   "uid": "0001628280-26-078451:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL YOU $17M - Seidman (CEO) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856314/000162828026078451/0001628280-26-078451-index.htm"
+  },
+  {
+   "uid": "0000908834-26-000601:23",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SN $17M - Barrocas (CEO) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493596:3",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY UTI $16.5M - Coliseum Capital Managemen (Director) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm"
+  },
+  {
+   "uid": "0000908834-26-000601:22",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SN $11.6M - Barrocas (CEO) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm"
+  },
+  {
+   "uid": "0000908834-26-000601:5",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL SN $11.3M - Barrocas (CEO) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493596:2",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY UTI $11M - Coliseum Capital Managemen (Director) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm"
+  },
+  {
+   "uid": "0002089261-26-000009:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY N/A $10M - Partners Group Finance - 12/1",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089261/000208926126000009/0002089261-26-000009-index.htm"
+  },
+  {
+   "uid": "0000895345-26-000515:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY SKYD $9.8M - Cardinale (Director) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012112",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL RSKD $8.8M - Assaf (Director) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907705/000195004726012112/0001950047-26-012112-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012127",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL CVNA $8.4M - Bhjc Trust (Officer) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1700537/000195004726012127/0001950047-26-012127-index.htm"
+  },
+  {
+   "uid": "0000905148-26-005274",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $6.5M - Isq Global Fund (10%) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904934/000090514826005274/0000905148-26-005274-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012098",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL AS $5.9M - Stuart (Officer) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1988894/000195004726012098/0001950047-26-012098-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012116",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL P $5.7M - Eec Trust Dtd (Director) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651902/000195004726012116/0001950047-26-012116-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012115",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL P $5.7M - Rwc Trust Dtd (Director) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651902/000195004726012115/0001950047-26-012115-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012121",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udd34 SELL HNGE $5.1M - James (Officer) - 12/10 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673743/000195004726012121/0001950047-26-012121-index.htm"
+  },
+  {
+   "uid": "0001628280-26-078478:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY MELI $4.5M - Sanders (Director) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912731/000162828026078478/0001628280-26-078478-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493596:1",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY UTI $4.4M - Coliseum Capital Managemen (Director) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000529:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY LEO $1.4M - Saba Capital Management (10% Owner) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000529/0001510281-26-000529-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000530:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY TCPC $1.4M - Saba Capital Management (10% Owner) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000530/0001510281-26-000530-index.htm"
+  },
+  {
+   "uid": "0000764065-26-000123:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY CLF $1.1M - Goncalves (Chair) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1236128/000076406526000123/0000764065-26-000123-index.htm"
+  },
+  {
+   "uid": "0000764065-26-000121:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY CLF $1.1M - Goncalves (Pres) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000052:4",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $641K - Cannon (CEO,) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm"
+  },
+  {
+   "uid": "0001628280-26-078491:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY BKV $501K - Kalnin (CEO) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953932/000162828026078491/0001628280-26-078491-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000052:3",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $458K - Cannon (CEO,) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm"
+  },
+  {
+   "uid": "0001104659-26-136068:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY ECX $414K - Shen (CEO) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm"
+  },
+  {
+   "uid": "0001193125-26-493222:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY TEN $404K - Tsakos (CEO) - 12/8",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1229508/000119312526493222/0001193125-26-493222-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000052:5",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $306K - Cannon (CEO,) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm"
+  },
+  {
+   "uid": "0001623187-26-000005:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY MTDR $240K - Ward (Director) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623187/000162318726000005/0001623187-26-000005-index.htm"
+  },
+  {
+   "uid": "0000764065-26-000125:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY CLF $100K - Koci (Pres) - 12/10",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1316514/000076406526000125/0000764065-26-000125-index.htm"
+  },
+  {
+   "uid": "0001540655-26-000043:0",
+   "queued_at": "2026-12-11T03:46:35.425974+00:00",
+   "text": "\ud83d\udfe2 BUY MTDR $95K - Foran (Chair) - 12/9",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540655/000154065526000043/0001540655-26-000043-index.htm"
   }
  ]
 }
