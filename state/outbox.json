@@ -1,55 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001104659-26-133377:0",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY BHR $50K - Haiman (CLO) - 11/30",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1740897/000110465926133377/0001104659-26-133377-index.htm"
-  },
-  {
-   "uid": "0001104659-26-133485:0",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY BHR $25K - Coe (CFO and CAO) - 11/27",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2004625/000110465926133485/0001104659-26-133485-index.htm"
-  },
-  {
-   "uid": "0001104659-26-133377:2",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY BHR $25K - Haiman (CLO) - 11/30",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1740897/000110465926133377/0001104659-26-133377-index.htm"
-  },
-  {
-   "uid": "0001628280-26-076349:0",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY SRTA $25K - Tomkiel (Counsel) - 11/27",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1859484/000162828026076349/0001628280-26-076349-index.htm"
-  },
-  {
-   "uid": "0001104659-26-133377:1",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY BHR $24K - Haiman (CLO) - 11/30",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1740897/000110465926133377/0001104659-26-133377-index.htm"
-  },
-  {
-   "uid": "0001628280-26-076347:0",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY SRTA $24K - Lauck (Director) - 11/30",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1970526/000162828026076347/0001628280-26-076347-index.htm"
-  },
-  {
-   "uid": "0001104659-26-133485:1",
-   "queued_at": "2026-12-02T08:37:14.056990+00:00",
-   "text": "\ud83d\udfe2 BUY BHR $17K - Coe (CFO and CAO) - 11/27",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2004625/000110465926133485/0001104659-26-133485-index.htm"
-  },
-  {
    "uid": "0001104659-26-133388:0",
    "queued_at": "2026-12-02T08:37:14.056990+00:00",
    "text": "\ud83d\udfe2 BUY NONE $11K - Huskinson (CFO, CCO and) - 11/30",
@@ -3499,6 +3450,55 @@
    "text": "\ud83d\udfe2 BUY PANW $50K-100K - Jackson (Rep. IL01) - traded 11/17 (27d ago)",
    "source": "house",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+  },
+  {
+   "uid": "0000950142-26-003295:2",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY FLG $31.8M - Liberty Capital (Director) - 12/15",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015237/000095014226003295/0000950142-26-003295-index.htm"
+  },
+  {
+   "uid": "0001140361-26-048197:0",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY PROK $10M - Control Empresarial De (10% Owner) - 12/11",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000114036126048197/0001140361-26-048197-index.htm"
+  },
+  {
+   "uid": "0000950142-26-003295:1",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY FLG $9.2M - Liberty Capital (Director) - 12/14",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015237/000095014226003295/0000950142-26-003295-index.htm"
+  },
+  {
+   "uid": "0000950142-26-003295:0",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY FLG $9.2M - Liberty Capital (Director) - 12/11",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015237/000095014226003295/0000950142-26-003295-index.htm"
+  },
+  {
+   "uid": "0000921895-26-003344:0",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY BH $4M - Biglari (Chair) - 12/15",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003344/0000921895-26-003344-index.htm"
+  },
+  {
+   "uid": "0001193125-26-498098:0",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY NMM $1.5M - Frangou (See Remarks) - 12/11",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526498098/0001193125-26-498098-index.htm"
+  },
+  {
+   "uid": "0001104659-26-137466:0",
+   "queued_at": "2026-12-16T09:59:10.782471+00:00",
+   "text": "\ud83d\udfe2 BUY NASDAQ:SVC $1.1M - Portnoy (Director) - 12/14",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1273871/000110465926137466/0001104659-26-137466-index.htm"
   }
  ]
 }
