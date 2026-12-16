@@ -1,5 +1,5 @@
 {
- "cash": 58776.42999999998,
+ "cash": 89381.27999999997,
  "closed": [
   {
    "closed": "2026-11-17",
@@ -77,6 +77,39 @@
    "shares": 27,
    "ticker": "AVGO",
    "why": "Allen, Richard W. (Rep. GA12)"
+  },
+  {
+   "closed": "2026-12-16",
+   "cost": 9968.37,
+   "entry": 43.53,
+   "exit": 47.8,
+   "opened": "2026-10-14",
+   "pnl": 977.83,
+   "shares": 229,
+   "ticker": "VZ",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "closed": "2026-12-16",
+   "cost": 9990.0,
+   "entry": 16.65,
+   "exit": 16.04,
+   "opened": "2026-10-14",
+   "pnl": -366.0,
+   "shares": 600,
+   "ticker": "TNDM",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "closed": "2026-12-16",
+   "cost": 9953.17,
+   "entry": 102.61,
+   "exit": 103.45,
+   "opened": "2026-10-14",
+   "pnl": 81.48,
+   "shares": 97,
+   "ticker": "ABT",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
   }
  ],
  "marks": [
@@ -419,33 +452,14 @@
    "date": "2026-12-15",
    "equity": 98616.84,
    "spy": 697.43
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 98556.32,
+   "spy": 688.57
   }
  ],
  "open": [
-  {
-   "cost": 9968.37,
-   "entry": 43.53,
-   "opened": "2026-10-14",
-   "shares": 229,
-   "ticker": "VZ",
-   "why": "Cisneros, Gilbert (Rep. CA31)"
-  },
-  {
-   "cost": 9990.0,
-   "entry": 16.65,
-   "opened": "2026-10-14",
-   "shares": 600,
-   "ticker": "TNDM",
-   "why": "Cisneros, Gilbert (Rep. CA31)"
-  },
-  {
-   "cost": 9953.17,
-   "entry": 102.61,
-   "opened": "2026-10-14",
-   "shares": 97,
-   "ticker": "ABT",
-   "why": "Cisneros, Gilbert (Rep. CA31)"
-  },
   {
    "cost": 9774.24,
    "entry": 349.08,
