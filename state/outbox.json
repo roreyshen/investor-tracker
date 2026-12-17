@@ -1,34 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001134727-26-000015:7",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL ALAB $10.5M - Alba (Director) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1736297/000113472726000015/0001134727-26-000015-index.htm"
-  },
-  {
-   "uid": "0001193125-26-487530:0",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL CTEV $10.3M - Corporate Investors Viii (10% Owner) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1827933/000119312526487530/0001193125-26-487530-index.htm"
-  },
-  {
-   "uid": "0001193125-26-487527:0",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL CTEV $10.3M - Music (10% Owner) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1834610/000119312526487527/0001193125-26-487527-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011828",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL APH $8.3M - Michael (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1648860/000195004726011828/0001950047-26-011828-index.htm"
-  },
-  {
    "uid": "0001964306-26-000534",
    "queued_at": "2026-12-04T07:18:45.761509+00:00",
    "text": "\ud83d\udd34 SELL V $8.2M - Taneja (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3471,34 @@
    "text": "\ud83d\udfe2 BUY CBAN $1K - Bagwell (Executive VP) - 12/16",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1687883/000168788326000006/0001687883-26-000006-index.htm"
+  },
+  {
+   "uid": "0001193125-26-500059:6",
+   "queued_at": "2026-12-17T07:36:58.290570+00:00",
+   "text": "\ud83d\udd34 SELL ABNB $16.7M - Chesky (Chair) - 12/15",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834152/000119312526500059/0001193125-26-500059-index.htm"
+  },
+  {
+   "uid": "0001193125-26-500059:2",
+   "queued_at": "2026-12-17T07:36:58.290570+00:00",
+   "text": "\ud83d\udd34 SELL ABNB $15.2M - Chesky (Chair) - 12/14",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834152/000119312526500059/0001193125-26-500059-index.htm"
+  },
+  {
+   "uid": "0001493152-26-057100:0",
+   "queued_at": "2026-12-17T07:36:58.290570+00:00",
+   "text": "\ud83d\udfe2 BUY LOBO $2.2M - Xu (Chair) - 12/14",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm"
+  },
+  {
+   "uid": "0001193125-26-500151:0",
+   "queued_at": "2026-12-17T07:36:58.290570+00:00",
+   "text": "\ud83d\udfe2 BUY NMM $1.2M - Frangou (See Remarks) - 12/14",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526500151/0001193125-26-500151-index.htm"
   }
  ]
 }
