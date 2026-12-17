@@ -1,20 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001964306-26-000534",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL V $8.2M - Taneja (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1532601/000196430626000534/0001964306-26-000534-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011882",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL NAVN $8M - Michael (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/2085077/000195004726011882/0001950047-26-011882-index.htm"
-  },
-  {
    "uid": "0001959173-26-008575",
    "queued_at": "2026-12-04T07:18:45.761509+00:00",
    "text": "\ud83d\udd34 SELL TMO $7M - Casper (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3485,20 @@
    "text": "\ud83d\udfe2 BUY NMM $1.2M - Frangou (See Remarks) - 12/14",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526500151/0001193125-26-500151-index.htm"
+  },
+  {
+   "uid": "0000950103-26-019385",
+   "queued_at": "2026-12-17T14:38:26.210142+00:00",
+   "text": "\ud83d\udd34 SELL BLBLF $29.8M - Vanship Limited (Affiliate) - 12/17 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765369/000095010326019385/0000950103-26-019385-index.htm"
+  },
+  {
+   "uid": "0001458423-26-000014:0",
+   "queued_at": "2026-12-17T14:38:26.210142+00:00",
+   "text": "\ud83d\udfe2 BUY USAR $2.8M - Blitzer (Director) - 12/16",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm"
   }
  ]
 }
