@@ -457,6 +457,11 @@
    "date": "2026-12-16",
    "equity": 98556.32,
    "spy": 688.57
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 98556.32,
+   "spy": 688.57
   }
  ],
  "open": [
@@ -469,7 +474,33 @@
    "why": "Case, Ed (Rep. HI01)"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "picked": "2026-12-17",
+   "ticker": "SKYD",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "picked": "2026-12-17",
+   "ticker": "PBT",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "picked": "2026-12-17",
+   "ticker": "NHI",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "picked": "2026-12-17",
+   "ticker": "SHAK",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  },
+  {
+   "picked": "2026-12-17",
+   "ticker": "COMP",
+   "why": "Cisneros, Gilbert (Rep. CA31)"
+  }
+ ],
  "started": "2026-09-14",
  "strategy": "congress"
 }
