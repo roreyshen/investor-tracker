@@ -1,55 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001959173-26-008575",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL TMO $7M - Casper (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1216055/000195917326008575/0001959173-26-008575-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011873",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL SAIL $5.6M - Matthew (Officer) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000195004726011873/0001950047-26-011873-index.htm"
-  },
-  {
-   "uid": "0001950047-26-011870",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udd34 SELL PGNY $5.1M - Anevski South Dakota (Director) - 12/3 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1576147/000195004726011870/0001950047-26-011870-index.htm"
-  },
-  {
-   "uid": "0001213900-26-126614:4",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udfe2 BUY JBS $4.7M - Batista (Director) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126614/0001213900-26-126614-index.htm"
-  },
-  {
-   "uid": "0001213900-26-126612:4",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udfe2 BUY JBS $4.7M - Batista (Director) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126612/0001213900-26-126612-index.htm"
-  },
-  {
-   "uid": "0001510281-26-000505:0",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udfe2 BUY DXYZ $2.9M - Saba Capital Management (10% Owner) - 12/2",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000505/0001510281-26-000505-index.htm"
-  },
-  {
-   "uid": "0001213900-26-126592:1",
-   "queued_at": "2026-12-04T07:18:45.761509+00:00",
-   "text": "\ud83d\udfe2 BUY FBDT $2M - Basolis (Director) - 11/30",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/0001213900-26-126592-index.htm"
-  },
-  {
    "uid": "0001999001-26-000127:1",
    "queued_at": "2026-12-04T07:18:45.761509+00:00",
    "text": "\ud83d\udfe2 BUY FUN $1.8M - Jaffer (Director) - 12/2",
@@ -3499,6 +3450,55 @@
    "text": "\ud83d\udfe2 BUY USAR $2.8M - Blitzer (Director) - 12/16",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm"
+  },
+  {
+   "uid": "0002116336-26-000004:1",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udfe2 BUY VDTA $251K - Soni (Chair) - 11/2",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116336/000211633626000004/0002116336-26-000004-index.htm"
+  },
+  {
+   "uid": "20038024:0",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udd34 SELL Fairfield-Suisun CA SC $500K-1M - Peters (Rep. CA50) - traded 11/20 (26d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+   "uid": "20038024:1",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udd34 SELL Los Angeles CNTY EXCIS $500K-1M - Peters (Rep. CA50) - traded 11/6 (40d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+   "uid": "20038024:2",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udfe2 BUY Santa Rosa CA Wtr Util $250K-500K - Peters (Rep. CA50) - traded 11/19 (27d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+   "uid": "20038024:3",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udfe2 BUY U.S. Treasury Bill $100K-250K - Peters (Rep. CA50) - traded 11/23 (23d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+   "uid": "20038024:4",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udfe2 BUY U.S. Treasury Bill $50K-100K - Peters (Rep. CA50) - traded 11/2 (44d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+   "uid": "20038024:5",
+   "queued_at": "2026-12-17T19:23:17.552748+00:00",
+   "text": "\ud83d\udfe2 BUY U.S. Treasury Bill $100K-250K - Peters (Rep. CA50) - traded 11/9 (37d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
   }
  ]
 }
