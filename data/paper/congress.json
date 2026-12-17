@@ -1,5 +1,5 @@
 {
- "cash": 89381.27999999997,
+ "cash": 39416.13999999995,
  "closed": [
   {
    "closed": "2026-11-17",
@@ -472,35 +472,49 @@
    "shares": 28,
    "ticker": "AAPL",
    "why": "Case, Ed (Rep. HI01)"
-  }
- ],
- "pending": [
+  },
   {
-   "picked": "2026-12-17",
+   "cost": 9994.88,
+   "entry": 7.76,
+   "opened": "2026-12-17",
+   "shares": 1288,
    "ticker": "SKYD",
    "why": "Cisneros, Gilbert (Rep. CA31)"
   },
   {
-   "picked": "2026-12-17",
+   "cost": 9998.1,
+   "entry": 26.45,
+   "opened": "2026-12-17",
+   "shares": 378,
    "ticker": "PBT",
    "why": "Cisneros, Gilbert (Rep. CA31)"
   },
   {
-   "picked": "2026-12-17",
+   "cost": 9992.16,
+   "entry": 61.68,
+   "opened": "2026-12-17",
+   "shares": 162,
    "ticker": "NHI",
    "why": "Cisneros, Gilbert (Rep. CA31)"
   },
   {
-   "picked": "2026-12-17",
+   "cost": 9990.24,
+   "entry": 64.04,
+   "opened": "2026-12-17",
+   "shares": 156,
    "ticker": "SHAK",
    "why": "Cisneros, Gilbert (Rep. CA31)"
   },
   {
-   "picked": "2026-12-17",
+   "cost": 9989.76,
+   "entry": 10.32,
+   "opened": "2026-12-17",
+   "shares": 968,
    "ticker": "COMP",
    "why": "Cisneros, Gilbert (Rep. CA31)"
   }
  ],
+ "pending": [],
  "started": "2026-09-14",
  "strategy": "congress"
 }
