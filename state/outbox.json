@@ -1,62 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001628280-26-077381:0",
-   "queued_at": "2026-12-04T23:28:56.887953+00:00",
-   "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
-  },
-  {
-   "uid": "0000950157-26-001315:0",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL RKT $600M - Gilbert (10% Owner) - 12/2",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm"
-  },
-  {
-   "uid": "0001596532-26-000316:4",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL ANET $41.9M - Ullal (CEO and) - 12/2",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1605809/000159653226000316/0001596532-26-000316-index.htm"
-  },
-  {
-   "uid": "0001818599-26-000001:0",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL LI $16.6M - Wang (Director) - 12/1",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1818599/000181859926000001/0001818599-26-000001-index.htm"
-  },
-  {
-   "uid": "0001818599-26-000001:1",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL LI $12.8M - Wang (Director) - 12/2",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1818599/000181859926000001/0001818599-26-000001-index.htm"
-  },
-  {
-   "uid": "0001510281-26-000511:0",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udfe2 BUY DXYZ $3.5M - Saba Capital Management (10% Owner) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm"
-  },
-  {
-   "uid": "20036879:1",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL JP Morgan Chase Financ $500K-1M - Biggs (Rep. SC03) - traded 10/23 (41d ago)",
-   "source": "house",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
-  },
-  {
-   "uid": "20036879:2",
-   "queued_at": "2026-12-05T04:38:56.837676+00:00",
-   "text": "\ud83d\udd34 SELL KKR Real Estate Select $100K-250K - Biggs (Rep. SC03) - traded 10/21 (43d ago)",
-   "source": "house",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
-  },
-  {
    "uid": "0002085929-26-000017",
    "queued_at": "2026-12-08T00:01:22.739497+00:00",
    "text": "\ud83d\udd34 SELL BNTX $391.6M - Medine Gmbh (Officer) - 12/7 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3443,62 @@
    "text": "\ud83d\udd34 SELL BILI $31M - Chen (Chair) - 12/17",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1765369/000095010326019488/0000950103-26-019488-index.htm"
+  },
+  {
+   "uid": "0001631680-26-000002:0",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY FMFG $13.1M - Renbaum (10% Owner) - 12/16",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1958843/000163168026000002/0001631680-26-000002-index.htm"
+  },
+  {
+   "uid": "0001045463-26-000031:0",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY PRTA $1M - Scully (10% Owner) - 12/16",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000031/0001045463-26-000031-index.htm"
+  },
+  {
+   "uid": "0001493152-26-057312:2",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY BBCI $500K - Loo (CEO) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226057312/0001493152-26-057312-index.htm"
+  },
+  {
+   "uid": "0001411833-26-000016:1",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY CLNE $23K - Corbus (Pres) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1411833/000141183326000016/0001411833-26-000016-index.htm"
+  },
+  {
+   "uid": "0001411833-26-000016:0",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY CLNE $23K - Corbus (Pres) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1411833/000141183326000016/0001411833-26-000016-index.htm"
+  },
+  {
+   "uid": "0002138285-26-000006:0",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY CLNE $17K - Frabotta (COO) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2138285/000213828526000006/0002138285-26-000006-index.htm"
+  },
+  {
+   "uid": "0002156859-26-000006:0",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY CLNE $12K - Armstrong (CFO) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2156859/000215685926000006/0002156859-26-000006-index.htm"
+  },
+  {
+   "uid": "0001411833-26-000016:2",
+   "queued_at": "2026-12-18T19:47:25.841977+00:00",
+   "text": "\ud83d\udfe2 BUY CLNE $11K - Corbus (Pres) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1411833/000141183326000016/0001411833-26-000016-index.htm"
   }
  ]
 }
