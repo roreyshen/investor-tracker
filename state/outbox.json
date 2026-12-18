@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001628280-26-077381:1",
-   "queued_at": "2026-12-04T23:28:56.887953+00:00",
-   "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
-  },
-  {
    "uid": "0001628280-26-077381:0",
    "queued_at": "2026-12-04T23:28:56.887953+00:00",
    "text": "\ud83d\udfe2 BUY CWBC $23K - Bartlein (Director) - 12/3",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udfe2 BUY EML $26K - Everets (Director) - 12/16",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1193147/000003110726000058/0000031107-26-000058-index.htm"
+  },
+  {
+   "uid": "0000950103-26-019488:0",
+   "queued_at": "2026-12-18T15:07:17.965397+00:00",
+   "text": "\ud83d\udd34 SELL BILI $31M - Chen (Chair) - 12/17",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765369/000095010326019488/0000950103-26-019488-index.htm"
   }
  ]
 }
