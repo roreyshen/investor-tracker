@@ -1,69 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0002150506-26-000005:0",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY BHVN $2.8M - Yetimoglu (Director) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000005/0002150506-26-000005-index.htm"
-  },
-  {
-   "uid": "0001498547-26-000095:0",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY NONE $2.4M - Ressler (Pres) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000095/0001498547-26-000095-index.htm"
-  },
-  {
-   "uid": "0001794034-26-000009:1",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY OFIX $2M - Juniper Investment Company (10% Owner) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1794034/000179403426000009/0001794034-26-000009-index.htm"
-  },
-  {
-   "uid": "0001398344-26-021490:1",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY BPRE $1.1M - Kamfar (Director) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm"
-  },
-  {
-   "uid": "0001182684-26-000027:2",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY TXO $1M - Simpson (Director) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1559432/000118268426000027/0001182684-26-000027-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000049:5",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $732K - Cannon (CEO,) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000049/0001666120-26-000049-index.htm"
-  },
-  {
-   "uid": "0000921895-26-003323:1",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY BH $668K - Biglari (Chair) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003323/0000921895-26-003323-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000049:6",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $426K - Cannon (CEO,) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000049/0001666120-26-000049-index.htm"
-  },
-  {
-   "uid": "0001425324-26-000005:1",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY FRME $401K - Stewart (Pres) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1425324/000142532426000005/0001425324-26-000005-index.htm"
-  },
-  {
    "uid": "0001749894-26-000009:0",
    "queued_at": "2026-12-08T00:01:22.739497+00:00",
    "text": "\ud83d\udfe2 BUY CUBI $360K - Sidhu (CEO) - 12/7",
@@ -3499,6 +3436,69 @@
    "text": "\ud83d\udfe2 BUY US Tres Bill Int 0.000 $250K-500K - Cohen (Rep. TN09) - traded 11/27 (20d ago)",
    "source": "house",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+  },
+  {
+   "uid": "0001193125-26-503585:4",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $160.1M - Berkshire Hathaway Inc (10% Owner) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0001193125-26-503585:0",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $58.8M - Berkshire Hathaway Inc (10% Owner) - 12/16",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0001193125-26-503585:2",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $30.2M - Berkshire Hathaway Inc (10% Owner) - 12/17",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0001193125-26-503585:1",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $22.9M - Berkshire Hathaway Inc (10% Owner) - 12/17",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0001193125-26-503585:5",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $22.5M - Berkshire Hathaway Inc (10% Owner) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0000919574-26-008514",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udd34 SELL OPI $17.9M - Redwood Capital Management (Affiliate) - 12/18 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1456772/000091957426008514/0000919574-26-008514-index.htm"
+  },
+  {
+   "uid": "0001193125-26-503585:3",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DAL $14M - Berkshire Hathaway Inc (10% Owner) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000555:0",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY DSM $1.1M - Saba Capital Management (10% Owner) - 12/17",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000555/0001510281-26-000555-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000558:0",
+   "queued_at": "2026-12-19T02:28:28.952129+00:00",
+   "text": "\ud83d\udfe2 BUY TCPC $1.1M - Saba Capital Management (10% Owner) - 12/17",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000558/0001510281-26-000558-index.htm"
   }
  ]
 }
