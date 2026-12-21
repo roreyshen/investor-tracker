@@ -1,34 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001749894-26-000009:0",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY CUBI $360K - Sidhu (CEO) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1749894/000174989426000009/0001749894-26-000009-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000049:1",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $288K - Cannon (CEO,) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000049/0001666120-26-000049-index.htm"
-  },
-  {
-   "uid": "0000040417-26-000059:0",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY GAM $216K - Stark (VP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1315319/000004041726000059/0000040417-26-000059-index.htm"
-  },
-  {
-   "uid": "0001628280-26-077715:0",
-   "queued_at": "2026-12-08T00:01:22.739497+00:00",
-   "text": "\ud83d\udfe2 BUY XRN $99K - Hawkins (Director) - 12/3",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077715/0001628280-26-077715-index.htm"
-  },
-  {
    "uid": "0001505732-26-000122:0",
    "queued_at": "2026-12-08T00:01:22.739497+00:00",
    "text": "\ud83d\udfe2 BUY BWFG $36K - Dale (Director) - 12/4",
@@ -3499,6 +3471,34 @@
    "text": "\ud83d\udfe2 BUY TCPC $1.1M - Saba Capital Management (10% Owner) - 12/17",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000558/0001510281-26-000558-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008934",
+   "queued_at": "2026-12-21T18:42:34.309252+00:00",
+   "text": "\ud83d\udd34 SELL DE $11.7M - Reed (Officer) - 12/21 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1687890/000195917326008934/0001959173-26-008934-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008939",
+   "queued_at": "2026-12-21T18:42:34.309252+00:00",
+   "text": "\ud83d\udd34 SELL APP $7.7M - Webb (Director) - 12/21 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000195917326008939/0001959173-26-008939-index.htm"
+  },
+  {
+   "uid": "0001140361-26-048942:0",
+   "queued_at": "2026-12-21T18:42:34.309252+00:00",
+   "text": "\ud83d\udfe2 BUY TROX $297K - Srivisal (CFO) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583731/000114036126048942/0001140361-26-048942-index.htm"
+  },
+  {
+   "uid": "0001104659-26-139499:0",
+   "queued_at": "2026-12-21T18:42:34.309252+00:00",
+   "text": "\ud83d\udfe2 BUY NBBK $20K - Evangelista (EVP, Dir) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926139499/0001104659-26-139499-index.htm"
   }
  ]
 }
