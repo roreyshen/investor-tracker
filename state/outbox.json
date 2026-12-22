@@ -1,20 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001959173-26-008715",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udd34 SELL APOS $6.3M - Belardi (Officer) - 12/9 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000195917326008715/0001959173-26-008715-index.htm"
-  },
-  {
-   "uid": "0001378404-26-000005:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY DEI $1000K - Panzer (Pres) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1378404/000137840426000005/0001378404-26-000005-index.htm"
-  },
-  {
    "uid": "0001378405-26-000007:0",
    "queued_at": "2026-12-09T22:10:46.614956+00:00",
    "text": "\ud83d\udfe2 BUY DEI $1000K - Kaplan (Chair) - 12/8",
@@ -3499,6 +3485,20 @@
    "text": "\ud83d\udfe2 BUY BRNX $3K - Zimmerman (CFO) - 12/21",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/2113833/000121390026131306/0001213900-26-131306-index.htm"
+  },
+  {
+   "uid": "0000950103-26-019614",
+   "queued_at": "2026-12-22T07:33:17.999472+00:00",
+   "text": "\ud83d\udd34 SELL CRWD $12.2M - Michael (Officer) - 12/21 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1968270/000095010326019614/0000950103-26-019614-index.htm"
+  },
+  {
+   "uid": "0001104659-26-139807:0",
+   "queued_at": "2026-12-22T07:33:17.999472+00:00",
+   "text": "\ud83d\udd34 SELL SPCX amount undisclosed - Musk (Chair) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm"
   }
  ]
 }
