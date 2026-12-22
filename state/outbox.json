@@ -1,90 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001378405-26-000007:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY DEI $1000K - Kaplan (Chair) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1378405/000137840526000007/0001378405-26-000007-index.htm"
-  },
-  {
-   "uid": "0002061858-26-000009:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY BULL $778K - Wang (CEO) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000051:3",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $657K - Cannon (CEO,) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000051/0001666120-26-000051-index.htm"
-  },
-  {
-   "uid": "0001236030-26-000010:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY CVM $500K - Kersten (CEO) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1236030/000123603026000010/0001236030-26-000010-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000051:4",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $380K - Cannon (CEO,) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000051/0001666120-26-000051-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000051:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $344K - Cannon (CEO,) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000051/0001666120-26-000051-index.htm"
-  },
-  {
-   "uid": "0001104659-26-135857:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY CTRN $36K - Liu (Director) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2027751/000110465926135857/0001104659-26-135857-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000857:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $11K - Wei (Chair) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113717/000104617926000857/0001046179-26-000857-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000862:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $5K - Mii (EVP and Co-COO) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113729/000104617926000862/0001046179-26-000862-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000816:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $5K - Chin (EVP and Co-COO) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2117998/000104617926000816/0001046179-26-000816-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000833:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Hou (SVP and) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113680/000104617926000833/0001046179-26-000833-index.htm"
-  },
-  {
-   "uid": "0002115263-26-000002:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Zhang (SVP and) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2115263/000211526326000002/0002115263-26-000002-index.htm"
-  },
-  {
    "uid": "0001046179-26-000866:0",
    "queued_at": "2026-12-09T22:10:46.614956+00:00",
    "text": "\ud83d\udfe2 BUY TSM $4K - Yeap (SVP) - 12/7",
@@ -3499,6 +3415,90 @@
    "text": "\ud83d\udd34 SELL SPCX amount undisclosed - Musk (Chair) - 12/18",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926139807/0001104659-26-139807-index.htm"
+  },
+  {
+   "uid": "0002011929-26-000011:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udd34 SELL SBLK $112.7M - Karellis (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011929/000201192926000011/0002011929-26-000011-index.htm"
+  },
+  {
+   "uid": "0001628280-26-080780:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY BORR $2.5M - Troim (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026080780/0001628280-26-080780-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000017:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $58K - Glessner (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1355961/000119901226000017/0001199012-26-000017-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000021:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $32K - Clark (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133795/000119901226000021/0001199012-26-000021-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000019:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $24K - Everson (Chair) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1199051/000119901226000019/0001199012-26-000019-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000020:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $14K - Ball (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131458/000119901226000020/0001199012-26-000020-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000015:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $14K - Greenwood (SVP CFO) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1199012/000119901226000015/0001199012-26-000015-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000016:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $10K - Hoopingarner (SVP COO) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1203247/000119901226000016/0001199012-26-000016-index.htm"
+  },
+  {
+   "uid": "0001199012-26-000018:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY UBCP $2K - Branstetter (SVP COO) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1608355/000119901226000018/0001199012-26-000018-index.htm"
+  },
+  {
+   "uid": "0001435109-26-000180:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $787 - Monte (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910629/000143510926000180/0001435109-26-000180-index.htm"
+  },
+  {
+   "uid": "0001435109-26-000181:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $500 - Booth - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1845014/000143510926000181/0001435109-26-000181-index.htm"
+  },
+  {
+   "uid": "0001435109-26-000179:0",
+   "queued_at": "2026-12-22T15:19:44.380169+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $213 - Monte (Director) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910629/000143510926000179/0001435109-26-000179-index.htm"
   }
  ]
 }
