@@ -1,55 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001046179-26-000866:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Yeap (SVP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113762/000104617926000866/0001046179-26-000866-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000859:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Wu (SVP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113784/000104617926000859/0001046179-26-000859-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000834:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Hsu (VP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2114031/000104617926000834/0001046179-26-000834-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000815:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Cao (VP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113031/000104617926000815/0001046179-26-000815-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000860:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Wang (SVP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2118010/000104617926000860/0001046179-26-000860-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000831:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Fang (SVP and GC) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113698/000104617926000831/0001046179-26-000831-index.htm"
-  },
-  {
-   "uid": "0001046179-26-000844:0",
-   "queued_at": "2026-12-09T22:10:46.614956+00:00",
-   "text": "\ud83d\udfe2 BUY TSM $4K - Lee (SVP) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2113739/000104617926000844/0001046179-26-000844-index.htm"
-  },
-  {
    "uid": "0001046179-26-000824:0",
    "queued_at": "2026-12-09T22:10:46.614956+00:00",
    "text": "\ud83d\udfe2 BUY TSM $4K - Chang (SVP) - 12/7",
@@ -3499,6 +3450,55 @@
    "text": "\ud83d\udfe2 BUY NONE $213 - Monte (Director) - 12/21",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1910629/000143510926000179/0001435109-26-000179-index.htm"
+  },
+  {
+   "uid": "0001104659-26-140009:0",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY KTTA $621K - Coastlands Capital Lp (10% Owner) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068530/000110465926140009/0001104659-26-140009-index.htm"
+  },
+  {
+   "uid": "0001104659-26-140009:1",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY KTTA $50K - Coastlands Capital Lp (10% Owner) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068530/000110465926140009/0001104659-26-140009-index.htm"
+  },
+  {
+   "uid": "0001213900-26-131834:0",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Sasson (Officer) - 12/22",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117759/000121390026131834/0001213900-26-131834-index.htm"
+  },
+  {
+   "uid": "0001213900-26-131836:0",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Brenmiller (CEO) - 12/22",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097892/000121390026131836/0001213900-26-131836-index.htm"
+  },
+  {
+   "uid": "0001213900-26-131837:0",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Zimmerman (CFO) - 12/22",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2113833/000121390026131837/0001213900-26-131837-index.htm"
+  },
+  {
+   "uid": "0001213900-26-131835:0",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Brenmiller (Officer) - 12/22",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026131835/0001213900-26-131835-index.htm"
+  },
+  {
+   "uid": "20037985:1",
+   "queued_at": "2026-12-22T21:00:48.946498+00:00",
+   "text": "\ud83d\udd34 SELL AMZN $100K-250K - Moskowitz (Rep. FL23) - traded 11/6 (45d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
   }
  ]
 }
