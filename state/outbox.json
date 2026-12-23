@@ -1,55 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001628280-26-078234:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udd34 SELL AMRX $19.9M - Patel (Pres) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1738701/000162828026078234/0001628280-26-078234-index.htm"
-  },
-  {
-   "uid": "0001628280-26-078234:1",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udd34 SELL AMRX $16M - Patel (Pres) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1738701/000162828026078234/0001628280-26-078234-index.htm"
-  },
-  {
-   "uid": "0000945621-26-001516:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY UWMC $6.1M - Oco Capital Gp (10% Owner) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1869719/000094562126001516/0000945621-26-001516-index.htm"
-  },
-  {
-   "uid": "0001722482-26-000004:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY AVTR $1.5M - Mehra (Director) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm"
-  },
-  {
-   "uid": "0001722482-26-000004:1",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY AVTR $1.4M - Mehra (Director) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm"
-  },
-  {
-   "uid": "0001398344-26-021648:2",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY BPRE $1.1M - Kamfar (Director) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021648/0001398344-26-021648-index.htm"
-  },
-  {
-   "uid": "0001398344-26-021648:1",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY BPRE $1M - Kamfar (Director) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021648/0001398344-26-021648-index.htm"
-  },
-  {
    "uid": "0001104659-26-136043:0",
    "queued_at": "2026-12-10T10:25:10.381740+00:00",
    "text": "\ud83d\udfe2 BUY CTRN $185K - Faw (Director) - 12/4",
@@ -3499,6 +3450,55 @@
    "text": "\ud83d\udfe2 BUY JUSH $16K - Barack (Pres) - 12/21",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1939867/000162828026080989/0001628280-26-080989-index.htm"
+  },
+  {
+   "uid": "0001601806-26-000009:1",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $2.5M - Kuba (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601806/000160180626000009/0001601806-26-000009-index.htm"
+  },
+  {
+   "uid": "0001601805-26-000009:1",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $2.5M - Shemesh (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm"
+  },
+  {
+   "uid": "0000904290-26-000013:1",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $2.5M - Ressler (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm"
+  },
+  {
+   "uid": "0001510281-26-000568:0",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY LEO $1M - Saba Capital Management (10% Owner) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000568/0001510281-26-000568-index.htm"
+  },
+  {
+   "uid": "0001601806-26-000009:0",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $20K - Kuba (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601806/000160180626000009/0001601806-26-000009-index.htm"
+  },
+  {
+   "uid": "0001601805-26-000009:0",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $20K - Shemesh (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm"
+  },
+  {
+   "uid": "0000904290-26-000013:0",
+   "queued_at": "2026-12-23T07:18:48.122626+00:00",
+   "text": "\ud83d\udfe2 BUY CMCT $20K - Ressler (Director) - 12/18",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm"
   }
  ]
 }
