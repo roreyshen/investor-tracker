@@ -1,48 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001628280-26-078230:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY REI $31K - Petrelli (Director) - 12/7",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1384195/000162828026078230/0001628280-26-078230-index.htm"
-  },
-  {
-   "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udd34 SELL King County Washington $250K-500K - Scott (Senator) - traded 11/13 (26d ago)",
-   "source": "senate",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
-  },
-  {
-   "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:1",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udd34 SELL Texas Water Dev Brd Re $100K-250K - Scott (Senator) - traded 11/10 (29d ago)",
-   "source": "senate",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
-  },
-  {
-   "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:2",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY Charleston SC Waterwor $100K-250K - Scott (Senator) - traded 11/10 (29d ago)",
-   "source": "senate",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
-  },
-  {
-   "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:3",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY Metropolitan Atlanta R $100K-250K - Scott (Senator) - traded 11/12 (27d ago)",
-   "source": "senate",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
-  },
-  {
-   "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:4",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY Metropolitan Atlanta R $100K-250K - Scott (Senator) - traded 11/12 (27d ago)",
-   "source": "senate",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
-  },
-  {
    "uid": "5bd12135-e879-4644-b658-8b2732c1ea80:5",
    "queued_at": "2026-12-10T10:25:10.381740+00:00",
    "text": "\ud83d\udfe2 BUY Metropolitan Atlanta R $500K-1M - Scott (Senator) - traded 11/12 (27d ago)",
@@ -3499,6 +3457,48 @@
    "text": "\ud83d\udd34 SELL ROK $100K-250K - Hern (Rep. OK01) - traded 11/27 (25d ago)",
    "source": "house",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+  },
+  {
+   "uid": "0001193125-26-507945:0",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udfe2 BUY N/A $37.9M - Brookfield Corp Ltd (10% Owner) - 11/1",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526507945/0001193125-26-507945-index.htm"
+  },
+  {
+   "uid": "0001959173-26-008976",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udd34 SELL TMUSL $8M - Sievert (Director) - 12/23 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000195917326008976/0001959173-26-008976-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132289:0",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Sasson (Officer) - 12/23",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117759/000121390026132289/0001213900-26-132289-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132290:0",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $3K - Brenmiller (Officer) - 12/23",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026132290/0001213900-26-132290-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132293:0",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $2K - Zimmerman (CFO) - 12/23",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2113833/000121390026132293/0001213900-26-132293-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132291:0",
+   "queued_at": "2026-12-23T20:43:24.526126+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $2K - Brenmiller (CEO) - 12/23",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097892/000121390026132291/0001213900-26-132291-index.htm"
   }
  ]
 }
