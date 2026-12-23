@@ -1,34 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001104659-26-136043:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY CTRN $185K - Faw (Director) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm"
-  },
-  {
-   "uid": "0001628280-26-078252:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY REI $142K - Johl (CFO) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2111739/000162828026078252/0001628280-26-078252-index.htm"
-  },
-  {
-   "uid": "0001628280-26-078230:1",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY REI $79K - Petrelli (Director) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1384195/000162828026078230/0001628280-26-078230-index.htm"
-  },
-  {
-   "uid": "0001104659-26-136044:0",
-   "queued_at": "2026-12-10T10:25:10.381740+00:00",
-   "text": "\ud83d\udfe2 BUY CTRN $38K - Heath (Director) - 12/4",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2027104/000110465926136044/0001104659-26-136044-index.htm"
-  },
-  {
    "uid": "0001628280-26-078230:0",
    "queued_at": "2026-12-10T10:25:10.381740+00:00",
    "text": "\ud83d\udfe2 BUY REI $31K - Petrelli (Director) - 12/7",
@@ -3499,6 +3471,34 @@
    "text": "\ud83d\udfe2 BUY CMCT $20K - Ressler (Director) - 12/18",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm"
+  },
+  {
+   "uid": "0001493152-26-057972:0",
+   "queued_at": "2026-12-23T15:03:56.310395+00:00",
+   "text": "\ud83d\udfe2 BUY GLSI $1000K - Hallock (CEO and CFO) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806925/000149315226057972/0001493152-26-057972-index.htm"
+  },
+  {
+   "uid": "20038076:29",
+   "queued_at": "2026-12-23T15:03:56.310395+00:00",
+   "text": "\ud83d\udd34 SELL ROK $100K-250K - Hern (Rep. OK01) - traded 12/14 (8d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+  },
+  {
+   "uid": "20038076:30",
+   "queued_at": "2026-12-23T15:03:56.310395+00:00",
+   "text": "\ud83d\udd34 SELL ROK $100K-250K - Hern (Rep. OK01) - 12/15",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+  },
+  {
+   "uid": "20038076:31",
+   "queued_at": "2026-12-23T15:03:56.310395+00:00",
+   "text": "\ud83d\udd34 SELL ROK $100K-250K - Hern (Rep. OK01) - traded 11/27 (25d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
   }
  ]
 }
