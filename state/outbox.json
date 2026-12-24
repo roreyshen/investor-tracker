@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001666120-26-000052:3",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $458K - Cannon (CEO,) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm"
-  },
-  {
    "uid": "0001104659-26-136068:0",
    "queued_at": "2026-12-11T03:46:35.425974+00:00",
    "text": "\ud83d\udfe2 BUY ECX $414K - Shen (CEO) - 12/9",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udfe2 BUY NONE $51K - Slotkin (Director) - 12/22",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1925309/000119312526508580/0001193125-26-508580-index.htm"
+  },
+  {
+   "uid": "0001104659-26-140710:6",
+   "queued_at": "2026-12-24T07:05:10.503526+00:00",
+   "text": "\ud83d\udd34 SELL SPCX $10.9M - Shotwell (Pres) - 12/21",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1768956/000110465926140710/0001104659-26-140710-index.htm"
   }
  ]
 }
