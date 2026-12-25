@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001104659-26-136068:0",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY ECX $414K - Shen (CEO) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm"
-  },
-  {
    "uid": "0001193125-26-493222:0",
    "queued_at": "2026-12-11T03:46:35.425974+00:00",
    "text": "\ud83d\udfe2 BUY TEN $404K - Tsakos (CEO) - 12/8",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udd34 SELL SPCX $10.9M - Shotwell (Pres) - 12/21",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1768956/000110465926140710/0001104659-26-140710-index.htm"
+  },
+  {
+   "uid": "20038106:0",
+   "queued_at": "2026-12-25T00:36:52.467241+00:00",
+   "text": "\ud83d\udd34 SELL NVDA $1K-15K - Evans (Rep. PA03) - traded 12/11 (12d ago)",
+   "source": "house",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
   }
  ]
 }
