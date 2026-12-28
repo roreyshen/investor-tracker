@@ -1,62 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001193125-26-493222:0",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY TEN $404K - Tsakos (CEO) - 12/8",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1229508/000119312526493222/0001193125-26-493222-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000052:5",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $306K - Cannon (CEO,) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm"
-  },
-  {
-   "uid": "0001623187-26-000005:0",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY MTDR $240K - Ward (Director) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1623187/000162318726000005/0001623187-26-000005-index.htm"
-  },
-  {
-   "uid": "0000764065-26-000125:0",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY CLF $100K - Koci (Pres) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1316514/000076406526000125/0000764065-26-000125-index.htm"
-  },
-  {
-   "uid": "0001540655-26-000043:0",
-   "queued_at": "2026-12-11T03:46:35.425974+00:00",
-   "text": "\ud83d\udfe2 BUY MTDR $95K - Foran (Chair) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1540655/000154065526000043/0001540655-26-000043-index.htm"
-  },
-  {
-   "uid": "0001959173-26-008741",
-   "queued_at": "2026-12-11T20:12:51.693446+00:00",
-   "text": "\ud83d\udd34 SELL GD $14M - Gilliland (Officer) - 12/11 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1637884/000195917326008741/0001959173-26-008741-index.htm"
-  },
-  {
-   "uid": "0001193125-26-494199:0",
-   "queued_at": "2026-12-11T20:12:51.693446+00:00",
-   "text": "\ud83d\udfe2 BUY SF $1M - Kruszewski (CEO) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm"
-  },
-  {
-   "uid": "0001628280-26-078546:0",
-   "queued_at": "2026-12-11T20:12:51.693446+00:00",
-   "text": "\ud83d\udfe2 BUY BORR $913K - Vaaler (CFO) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm"
-  },
-  {
    "uid": "0001104659-26-136384:0",
    "queued_at": "2026-12-11T20:12:51.693446+00:00",
    "text": "\ud83d\udfe2 BUY ECX $518K - Shen (CEO) - 12/10",
@@ -3499,6 +3443,62 @@
    "text": "\ud83d\udd34 SELL NVDA $1K-15K - Evans (Rep. PA03) - traded 12/11 (12d ago)",
    "source": "house",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+  },
+  {
+   "uid": "0001974078-26-000455",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udd34 SELL BRZE $14.2M - Agrawal (Director) - 12/24 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676238/000197407826000455/0001974078-26-000455-index.htm"
+  },
+  {
+   "uid": "0001887436-26-000007:0",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udfe2 BUY DMAC $12.5M - Trill (10% Owner) - 11/25",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1983161/000188743626000007/0001887436-26-000007-index.htm"
+  },
+  {
+   "uid": "0001950047-26-012653",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udd34 SELL DRI $8.3M - Todd (Officer) - 12/24 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579551/000195004726012653/0001950047-26-012653-index.htm"
+  },
+  {
+   "uid": "0001973379-26-000405",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udd34 SELL PDD $5.4M - Zhao (Officer) - 12/28 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1983928/000197337926000405/0001973379-26-000405-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132926:0",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $2K - Brenmiller (CEO) - 12/23",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097892/000121390026132926/0001213900-26-132926-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132927:0",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $2K - Brenmiller (Officer) - 12/24",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097861/000121390026132927/0001213900-26-132927-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132925:0",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $760 - Zimmerman (CFO) - 12/24",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2113833/000121390026132925/0001213900-26-132925-index.htm"
+  },
+  {
+   "uid": "0001213900-26-132926:1",
+   "queued_at": "2026-12-28T21:03:10.754950+00:00",
+   "text": "\ud83d\udfe2 BUY BRNX $451 - Brenmiller (CEO) - 12/24",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2097892/000121390026132926/0001213900-26-132926-index.htm"
   }
  ]
 }
