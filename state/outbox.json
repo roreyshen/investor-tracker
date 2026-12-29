@@ -1,27 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001193125-26-494443:0",
-   "queued_at": "2026-12-12T10:34:44.738270+00:00",
-   "text": "\ud83d\udfe2 BUY SUPA $2.5M - Metaplanet Holdings Inc (10% Owner) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2169183/000119312526494443/0001193125-26-494443-index.htm"
-  },
-  {
-   "uid": "0001510281-26-000537:0",
-   "queued_at": "2026-12-12T10:34:44.738270+00:00",
-   "text": "\ud83d\udfe2 BUY TCPC $1.5M - Saba Capital Management (10% Owner) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000537/0001510281-26-000537-index.htm"
-  },
-  {
-   "uid": "0001193125-26-494430:0",
-   "queued_at": "2026-12-12T10:34:44.738270+00:00",
-   "text": "\ud83d\udfe2 BUY NONE $769K - Lewinsohn (Director) - 12/9",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2002512/000119312526494430/0001193125-26-494430-index.htm"
-  },
-  {
    "uid": "0001193125-26-494430:1",
    "queued_at": "2026-12-12T10:34:44.738270+00:00",
    "text": "\ud83d\udfe2 BUY NONE $750K - Lewinsohn (Director) - 12/9",
@@ -3499,6 +3478,27 @@
    "text": "\ud83d\udd34 SELL NVDA amount undisclosed - Huang (Pres) - 12/22",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1197649/000119764926000017/0001197649-26-000017-index.htm"
+  },
+  {
+   "uid": "0001213900-26-133349:0",
+   "queued_at": "2026-12-29T19:13:27.011736+00:00",
+   "text": "\ud83d\udfe2 BUY SAGT $5.8M - Ng (CEO) - 12/24",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070001/000121390026133349/0001213900-26-133349-index.htm"
+  },
+  {
+   "uid": "0001376339-26-000101:0",
+   "queued_at": "2026-12-29T19:13:27.011736+00:00",
+   "text": "\ud83d\udfe2 BUY MDXG $958K - Capper (CEO) - 12/24",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1456817/000137633926000101/0001376339-26-000101-index.htm"
+  },
+  {
+   "uid": "0001435109-26-000182:0",
+   "queued_at": "2026-12-29T19:13:27.011736+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $500 - Staloch (Treasurer) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1867181/000143510926000182/0001435109-26-000182-index.htm"
   }
  ]
 }
