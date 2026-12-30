@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001123292-26-001684",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udd34 SELL RCUS $100M - Gilead Sciences Inc (10%) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000112329226001684/0001123292-26-001684-index.htm"
-  },
-  {
    "uid": "0001000275-26-000143",
    "queued_at": "2026-12-15T02:50:24.514514+00:00",
    "text": "\ud83d\udd34 SELL TPC $93.5M - Tutor (Affiliate) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udfe2 BUY XRPN $1.1M - Sbi Holdings Usa (10% Owner) - 12/28",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/2107413/000114036126049789/0001140361-26-049789-index.htm"
+  },
+  {
+   "uid": "0001628280-26-081463:0",
+   "queued_at": "2026-12-30T15:27:04.736397+00:00",
+   "text": "\ud83d\udfe2 BUY BORR $18.2M - Troim (Director) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm"
   }
  ]
 }
