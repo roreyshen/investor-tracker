@@ -1,27 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0000940805-26-000006",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udd34 SELL BIO-B $319.2M - Schwartz (Officer) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/940805/000094080526000006/0000940805-26-000006-index.htm"
-  },
-  {
-   "uid": "0001973727-26-000068",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udd34 SELL AVGO $225M - Gt Llc (Affiliate) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/2059824/000197372726000068/0001973727-26-000068-index.htm"
-  },
-  {
-   "uid": "0001193125-26-496228",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udd34 SELL U $206.9M - Silver Lake Partners (See Remarks) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1810806/000119312526496228/0001193125-26-496228-index.htm"
-  },
-  {
    "uid": "0001123292-26-001684",
    "queued_at": "2026-12-15T02:50:24.514514+00:00",
    "text": "\ud83d\udd34 SELL RCUS $100M - Gilead Sciences Inc (10%) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3478,27 @@
    "text": "\ud83d\udfe2 BUY 5.00% 01/01/2055 Gas S $250K-500K - Delbene (Rep. WA01) - traded 12/14 (14d ago)",
    "source": "house",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
+  },
+  {
+   "uid": "0000905148-26-005455",
+   "queued_at": "2026-12-30T07:22:24.569614+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $7.4M - Isq Global Fund (10%) - 12/29 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904934/000090514826005455/0000905148-26-005455-index.htm"
+  },
+  {
+   "uid": "0001140361-26-049789:2",
+   "queued_at": "2026-12-30T07:22:24.569614+00:00",
+   "text": "\ud83d\udfe2 BUY XRPN $1.1M - Sbi Holdings Usa (10% Owner) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107413/000114036126049789/0001140361-26-049789-index.htm"
+  },
+  {
+   "uid": "0001140361-26-049789:3",
+   "queued_at": "2026-12-30T07:22:24.569614+00:00",
+   "text": "\ud83d\udfe2 BUY XRPN $1.1M - Sbi Holdings Usa (10% Owner) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107413/000114036126049789/0001140361-26-049789-index.htm"
   }
  ]
 }
