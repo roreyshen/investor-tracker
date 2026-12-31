@@ -1,83 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0000895345-26-000521:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY SKYD $4.2M - Cardinale (Director) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm"
-  },
-  {
-   "uid": "0001510281-26-000539:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY GF $3.8M - Saba Capital Management (10% Owner) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000539/0001510281-26-000539-index.htm"
-  },
-  {
-   "uid": "0001628280-26-079062:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY SYM $2.2M - Pagliuca (Director) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000162828026079062/0001628280-26-079062-index.htm"
-  },
-  {
-   "uid": "0001193125-26-496069:1",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY LOGC $1.9M - Levy (Director) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526496069/0001193125-26-496069-index.htm"
-  },
-  {
-   "uid": "0001193125-26-496528:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY NMM $1.5M - Frangou (See Remarks) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526496528/0001193125-26-496528-index.htm"
-  },
-  {
-   "uid": "0001373604-26-000091:1",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY LENZ $1.3M - Leonard (10% Owner) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000091/0001373604-26-000091-index.htm"
-  },
-  {
-   "uid": "0001373604-26-000091:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY LENZ $1.2M - Leonard (10% Owner) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000091/0001373604-26-000091-index.htm"
-  },
-  {
-   "uid": "0001628280-26-079062:1",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY SYM $1M - Pagliuca (Director) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000162828026079062/0001628280-26-079062-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000054:1",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $599K - Cannon (CEO,) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm"
-  },
-  {
-   "uid": "0001319960-26-000018:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY BSM $471K - Carter (Exec Chair) - 12/10",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1621434/000131996026000018/0001319960-26-000018-index.htm"
-  },
-  {
-   "uid": "0001666120-26-000054:2",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $415K - Cannon (CEO,) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm"
-  },
-  {
    "uid": "0001666120-26-000054:3",
    "queued_at": "2026-12-15T02:50:24.514514+00:00",
    "text": "\ud83d\udfe2 BUY TEAM $413K - Cannon (CEO,) - 12/11",
@@ -3499,6 +3422,83 @@
    "text": "\ud83d\udd34 SELL MH Four Winds LLC Comp $250K-500K - Blumenthal (Senator) - traded 11/17 (43d ago)",
    "source": "senate",
    "url": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/"
+  },
+  {
+   "uid": "0001213900-26-134196:0",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udd34 SELL ELMT $20M - Schott (10% Owner) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2129861/000121390026134196/0001213900-26-134196-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515471:2",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udd34 SELL ABNB $15.8M - Chesky (Chair) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834152/000119312526515471/0001193125-26-515471-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515471:5",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udd34 SELL ABNB $15.7M - Chesky (Chair) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834152/000119312526515471/0001193125-26-515471-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515534:4",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY KYMR $7.8M - Baker Bros Advisors (Director) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2172823/000119312526515534/0001193125-26-515534-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515534:6",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY KYMR $5.6M - Baker Bros Advisors (Director) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2172823/000119312526515534/0001193125-26-515534-index.htm"
+  },
+  {
+   "uid": "0000905148-26-005462",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $5.6M - Isq Global Fund (10%) - 12/30 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904934/000090514826005462/0000905148-26-005462-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515534:1",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY KYMR $4.2M - Baker Bros Advisors (Director) - 12/28",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2172823/000119312526515534/0001193125-26-515534-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515397:6",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY FUND $2.1M - George (Director) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm"
+  },
+  {
+   "uid": "0001193125-26-515397:3",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY FUND $1.2M - George (Director) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000065:2",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $829K - Cannon (CEO,) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000065/0001666120-26-000065-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000065:0",
+   "queued_at": "2026-12-31T01:59:00.995124+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $713K - Cannon (CEO,) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000065/0001666120-26-000065-index.htm"
   }
  ]
 }
