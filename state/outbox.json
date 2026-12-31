@@ -1,13 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001666120-26-000054:3",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY TEAM $413K - Cannon (CEO,) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm"
-  },
-  {
    "uid": "0001319960-26-000018:1",
    "queued_at": "2026-12-15T02:50:24.514514+00:00",
    "text": "\ud83d\udfe2 BUY BSM $275K - Carter (Exec Chair) - 12/11",
@@ -3499,6 +3492,13 @@
    "text": "\ud83d\udfe2 BUY TEAM $713K - Cannon (CEO,) - 12/29",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000065/0001666120-26-000065-index.htm"
+  },
+  {
+   "uid": "0001104659-26-141783:0",
+   "queued_at": "2026-12-31T09:13:10.146381+00:00",
+   "text": "\ud83d\udd34 SELL SPCX amount undisclosed - Musk (Chair) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/0001104659-26-141783-index.htm"
   }
  ]
 }
