@@ -1,20 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001319960-26-000018:1",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY BSM $275K - Carter (Exec Chair) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1621434/000131996026000018/0001319960-26-000018-index.htm"
-  },
-  {
-   "uid": "0001193125-26-496068:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY LOGC $262K - Ward (Pres) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526496068/0001193125-26-496068-index.htm"
-  },
-  {
    "uid": "0001934692-26-000010:0",
    "queued_at": "2026-12-15T02:50:24.514514+00:00",
    "text": "\ud83d\udfe2 BUY MTDR $39K - Elsener (EVP,) - 12/11",
@@ -3499,6 +3485,20 @@
    "text": "\ud83d\udd34 SELL SPCX amount undisclosed - Musk (Chair) - 12/29",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/0001104659-26-141783-index.htm"
+  },
+  {
+   "uid": "0001750240-26-000007:3",
+   "queued_at": "2026-12-31T17:17:11.965732+00:00",
+   "text": "\ud83d\udfe2 BUY CRK $5M - Arkoma (10% Owner) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033484/000175024026000007/0001750240-26-000007-index.htm"
+  },
+  {
+   "uid": "0001750240-26-000007:1",
+   "queued_at": "2026-12-31T17:17:11.965732+00:00",
+   "text": "\ud83d\udfe2 BUY CRK $2.5M - Arkoma (10% Owner) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033484/000175024026000007/0001750240-26-000007-index.htm"
   }
  ]
 }
