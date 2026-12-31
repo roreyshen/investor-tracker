@@ -1,69 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001934692-26-000010:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY MTDR $39K - Elsener (EVP,) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1934692/000193469226000010/0001934692-26-000010-index.htm"
-  },
-  {
-   "uid": "20037991:0",
-   "queued_at": "2026-12-15T02:50:24.514514+00:00",
-   "text": "\ud83d\udfe2 BUY 1635 Chestnut Street $1M-5M - Pelosi (Rep. CA11) - traded 11/16 (25d ago)",
-   "source": "house",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
-  },
-  {
-   "uid": "0001193125-26-497465:0",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udfe2 BUY PROK $28.7M - Legorreta (Director) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm"
-  },
-  {
-   "uid": "0001950047-26-012268",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL RH $25.6M - Gary (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000195004726012268/0001950047-26-012268-index.htm"
-  },
-  {
-   "uid": "0001950047-26-012293",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL BEIGF $25.5M - Xiaobin (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1739452/000195004726012293/0001950047-26-012293-index.htm"
-  },
-  {
-   "uid": "0001973727-26-000070",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL AVGO $25M - Investments Lp (Director) - 12/14 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000070/0001973727-26-000070-index.htm"
-  },
-  {
-   "uid": "0001969223-26-001276",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL ADBE $19.8M - Narayen Family Trust (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1224154/000196922326001276/0001969223-26-001276-index.htm"
-  },
-  {
-   "uid": "0001950047-26-012288",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL MGNI $18.3M - Michael (Director) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1595974/000195004726012288/0001950047-26-012288-index.htm"
-  },
-  {
-   "uid": "0001950047-26-012292",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL AMD $16.3M - Lisa (Director) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1405109/000195004726012292/0001950047-26-012292-index.htm"
-  },
-  {
    "uid": "0001959173-26-008852",
    "queued_at": "2026-12-15T22:47:50.807762+00:00",
    "text": "\ud83d\udd34 SELL ABNB $16.3M - Chesky (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3436,69 @@
    "text": "\ud83d\udfe2 BUY CRK $2.5M - Arkoma (10% Owner) - 12/29",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/2033484/000175024026000007/0001750240-26-000007-index.htm"
+  },
+  {
+   "uid": "0001140361-26-050066:0",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY NONE $18M - Qatar (10% Owner) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020354/000114036126050066/0001140361-26-050066-index.htm"
+  },
+  {
+   "uid": "0000905148-26-005464",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $11.1M - Isq Global Fund (10%) - 12/31 - intends to sell (Form 144 notice, filed before the sale)",
+   "source": "form144",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904934/000090514826005464/0000905148-26-005464-index.htm"
+  },
+  {
+   "uid": "0000905148-26-005465:2",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udd34 SELL KNTK $11M - Isq Global Fund (10% Owner) - 12/31",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020905/000090514826005465/0000905148-26-005465-index.htm"
+  },
+  {
+   "uid": "0000947871-26-001151:1",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY NESR $5.1M - Al Nowais Yousif (Director) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107083/000094787126001151/0000947871-26-001151-index.htm"
+  },
+  {
+   "uid": "0000947871-26-001151:0",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY NESR $5M - Al Nowais Yousif (Director) - 12/29",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107083/000094787126001151/0000947871-26-001151-index.htm"
+  },
+  {
+   "uid": "0001231919-26-001805:0",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY BBTX $1.3M - Ra Capital Management (Director) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000066:1",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $736K - Cannon (CEO,) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000066:3",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $416K - Cannon (CEO,) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000066:0",
+   "queued_at": "2026-12-31T22:48:32.959452+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $365K - Cannon (CEO,) - 12/30",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm"
   }
  ]
 }
