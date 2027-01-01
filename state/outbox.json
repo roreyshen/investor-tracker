@@ -1,20 +1,6 @@
 {
  "pending": [
   {
-   "uid": "0001959173-26-008852",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udd34 SELL ABNB $16.3M - Chesky (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
-   "source": "form144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1834152/000195917326008852/0001959173-26-008852-index.htm"
-  },
-  {
-   "uid": "0001104659-26-137350:0",
-   "queued_at": "2026-12-15T22:47:50.807762+00:00",
-   "text": "\ud83d\udfe2 BUY HOOD $14.9M - Malka (Director) - 12/11",
-   "source": "form4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm"
-  },
-  {
    "uid": "0001959173-26-008829",
    "queued_at": "2026-12-15T22:47:50.807762+00:00",
    "text": "\ud83d\udd34 SELL KLAC $13.9M - Wallace (Officer) - 12/15 - intends to sell (Form 144 notice, filed before the sale)",
@@ -3499,6 +3485,20 @@
    "text": "\ud83d\udfe2 BUY TEAM $365K - Cannon (CEO,) - 12/30",
    "source": "form4",
    "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000067:0",
+   "queued_at": "2027-01-01T03:32:58.190486+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $862K - Cannon (CEO,) - 12/31",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000067/0001666120-26-000067-index.htm"
+  },
+  {
+   "uid": "0001666120-26-000067:1",
+   "queued_at": "2027-01-01T03:32:58.190486+00:00",
+   "text": "\ud83d\udfe2 BUY TEAM $642K - Cannon (CEO,) - 12/31",
+   "source": "form4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000067/0001666120-26-000067-index.htm"
   }
  ]
 }
